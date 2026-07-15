@@ -1,0 +1,64 @@
+body {
+    font-family: "Montenegrin Gothic One", serif;
+    font-weight: 400;
+    font-style: normal;}
+
+
+header {
+    background: #003366;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px;
+}
+
+.hero img {
+    width: 200px;
+    border-radius: 50%;
+}
+
+.project {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin: 20px;
+}
+
+.project img {
+    width: 300px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .project img {
+        width: 100%;
+    }
+}
